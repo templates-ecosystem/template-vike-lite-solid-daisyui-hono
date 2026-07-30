@@ -12,13 +12,7 @@ export default {
     vikeLite({
       serverEntry: 'server/index.ts'
     }),
-    vikeLiteSolid(),
-    ...process.env.NODE_ENV === 'production' ? [
-      (await import('standaloner/vite')).default({
-        bundle: true,
-        minify: true
-      })
-    ] : []
+    vikeLiteSolid()
   ],
   server: {
     port: 3000
