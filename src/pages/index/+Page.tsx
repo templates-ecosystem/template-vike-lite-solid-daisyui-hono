@@ -1,22 +1,18 @@
-import { createSignal } from 'solid-js'
+import { CallApi } from '@/components/CallApi'
+import { Checkbox } from '@/components/Checkbox'
 
 function Page() {
-  const [isChecked, setIsChecked] = createSignal(true)
-
   return (
     <>
       <h1>App: Vike Lite + Solid</h1>
 
-      <input
-        type="checkbox"
-        class="checkbox"
-        checked={isChecked()}
-        onChange={(event) => setIsChecked(event.currentTarget.checked)}
-      />
+      <div class="divider divider-neutral" />
 
-      <br />
+      <Checkbox />
 
-      The checkbox is: {isChecked() ? 'checked' : 'unchecked'}
+      <div class="divider divider-neutral" />
+
+      <CallApi />
     </>
   )
 }
