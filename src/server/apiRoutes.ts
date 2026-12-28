@@ -5,12 +5,11 @@ import api from './api'
 
 const apiRoutes = new Hono()
 
-type AnyApiFn = (payload?: unknown) => Promise<unknown>
-
 apiRoutes.post('/:functionName', async (c: Context) => {
   const functionName = c.req.param('functionName') as keyof typeof api
   if (!Object.hasOwn(api, functionName)) return c.json({ error: 'Function not found' }, 400)
   try {
+    type AnyApiFn = (payload?: unknown) => Promise<unknown>;
     const contentType = c.req.header('content-type')
     let result
     if (contentType) {
@@ -25,12 +24,10 @@ apiRoutes.post('/:functionName', async (c: Context) => {
     } else {
       result = await (api[functionName] as AnyApiFn)()
     }
-    if (result instanceof Response) return result
-    return c.json(result)
+    return result instanceof Response ? result : c.json(result)
   } catch (error) {
     console.error(error)
-    if (error instanceof HTTPException) return c.json({ error: error.name, message: error.message }, error.status)
-    return c.json({ error: 'Internal Server Error' }, 500)
+    return error instanceof HTTPException ? c.json({ error: error.name, message: error.message }, error.status) : c.json({ error: 'Internal Server Error' }, 500)
   }
 })
 
