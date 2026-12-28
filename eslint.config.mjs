@@ -34,6 +34,6 @@ export default defineConfig({
     'unicorn/numeric-separators-style': 0,
     'unicorn/prefer-node-protocol': 0,
 
-    'tailwindcss/no-custom-classname': [1, { whitelist: ['is-active'] }]
+    'tailwindcss/no-custom-classname': [1, { whitelist: ['is-active', 'list-row'] }]
   }
 })
