@@ -3372,8 +3372,8 @@ __metadata:
     tailwindcss: "npm:^4.3.3"
     typescript: "npm:^6.0.3"
     typescript-eslint: "npm:^8.77.0"
-    vike-lite: "npm:^1.21.5"
-    vike-lite-solid: "npm:^2.0.2"
+    vike-lite: "npm:^1.22.0"
+    vike-lite-solid: "npm:^2.1.0"
     vite: "npm:^8.4.6"
   languageName: unknown
   linkType: soft
@@ -3529,25 +3529,25 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vike-lite-solid@npm:^2.0.2":
-  version: 2.0.2
-  resolution: "vike-lite-solid@npm:2.0.2"
+"vike-lite-solid@npm:^2.1.0":
+  version: 2.1.0
+  resolution: "vike-lite-solid@npm:2.1.0"
   peerDependencies:
     "@solidjs/vite-plugin": ">=3"
     "@solidjs/web": ">=2"
     solid-js: ">=2"
     vike-lite: "*"
     vite: ">=8"
-  checksum: 10c0/90f575c723c400156eac2adb16878fc9ff66a377f55753690169b695387d5c4dd78a0da3b5dde50ceee868ad834638b79242d6154a1f0321f0531621ed3613d2
+  checksum: 10c0/273e6770c8ae77ef0f8e245e55e7501ff9f1265e24ebc02578df3e0981689058ddb5375e1eadcb2a36fe18bd77e046f69518cf3ef5e2614cbeec1d500dcc8007
   languageName: node
   linkType: hard
 
-"vike-lite@npm:^1.21.5":
-  version: 1.21.5
-  resolution: "vike-lite@npm:1.21.5"
+"vike-lite@npm:^1.22.0":
+  version: 1.22.0
+  resolution: "vike-lite@npm:1.22.0"
   peerDependencies:
     vite: ">=8"
-  checksum: 10c0/5c32b045fbc67f2e4961d49135b6293a2bbcf98b583804b95ab87100824bf1c5d31a6627bd9653a15b4a507729660e22af0d6b08e60814b89f1564963da5b609
+  checksum: 10c0/0b739f1443c5d0e5808909703d6908e6ebbef70d64326f333f2c82c77d4bfb99fc55b3da76d1da87bdcd56927c18317bb551d510f4428cfc5b9a66fde3712403
   languageName: node
   linkType: hard
 
