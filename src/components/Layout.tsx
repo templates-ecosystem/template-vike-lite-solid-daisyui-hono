@@ -1,11 +1,11 @@
 import '@/styles/styles.css'
 import '@/styles/tailwind.css'
 
-import type { JSX } from 'solid-js'
+import type { Element } from 'solid-js'
 
 import { Link } from '@/components/Link'
 
-function Sidebar(props: { children: JSX.Element }) {
+function Sidebar(props: { children: Element }) {
   return (
     <div
       id="sidebar"
@@ -23,7 +23,7 @@ function Sidebar(props: { children: JSX.Element }) {
   )
 }
 
-function Content(props: { children: JSX.Element }) {
+function Content(props: { children: Element }) {
   return (
     <div id="page-container">
       <div
@@ -40,7 +40,7 @@ function Content(props: { children: JSX.Element }) {
   )
 }
 
-export function Layout(props: { children: JSX.Element }) {
+export function Layout(props: { children: Element }) {
   return (
     <div
       style={{
